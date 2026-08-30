@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NutriGO — A Little Wellness, Everyday.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">
+      <img src="images/logo.jpg" alt="" class="nav__logomark" />
+      <span>NutriGO</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#variants">Variants</a>
+      <a href="#how">How it works</a>
+      <a href="#rewards">Rewards</a>
+    </nav>
+    <button class="nav__cart" id="cartToggle" aria-haspopup="dialog" aria-controls="cartDrawer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span class="nav__cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__blob" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">Nestlé Wellness Candy</p>
+        <h1 class="hero__title">A little wellness,<br><em>everyday.</em></h1>
+        <p class="hero__sub">Four bite-sized rituals for glow, immunity, calm and spark — backed by Nestlé, powered by real functional ingredients, and small enough to carry anywhere.</p>
+        <div class="hero__ctas">
+          <a href="#shop" class="btn btn--primary">Shop the range</a>
+          <a href="#how" class="btn btn--ghost">How it works</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>4</strong><span>Purpose-led variants</span></div>
+          <div><strong>৳199</strong><span>Starting price</span></div>
+          <div><strong>7</strong><span>Functional ingredients</span></div>
+        </div>
+      </div>
+      <div class="hero__art">
+        <div class="hero__pixie-wrap">
+          <img src="images/pixie.jpg" alt="Pixie, the NutriGO mascot, waving" class="hero__pixie" />
+        </div>
+        <span class="spark spark--1" aria-hidden="true">✦</span>
+        <span class="spark spark--2" aria-hidden="true">✦</span>
+        <span class="spark spark--3" aria-hidden="true">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VARIANT STRIP (dark) ============ -->
+  <section class="variants" id="variants">
+    <div class="section__inner">
+      <p class="eyebrow eyebrow--onDark">Meet the range</p>
+      <h2 class="section__title section__title--onDark">One little candy, one little lift.</h2>
+      <div class="variant-grid">
+        <article class="variant-card" style="--tag:#C98A3E">
+          <span class="variant-card__dot"></span>
+          <h3>NutriGlow</h3>
+          <p>Skin health</p>
+        </article>
+        <article class="variant-card" style="--tag:#4C8B4A">
+          <span class="variant-card__dot"></span>
+          <h3>NutriImmune</h3>
+          <p>Immunity</p>
+        </article>
+        <article class="variant-card" style="--tag:#3E6BAE">
+          <span class="variant-card__dot"></span>
+          <h3>NutriEase</h3>
+          <p>Stress relief</p>
+        </article>
+        <article class="variant-card" style="--tag:#D98A2E">
+          <span class="variant-card__dot"></span>
+          <h3>NutriSpark+</h3>
+          <p>Energy</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOP ============ -->
+  <section class="shop" id="shop">
+    <div class="section__inner">
+      <p class="eyebrow">Shop NutriGO</p>
+      <h2 class="section__title">Pick your power.</h2>
+      <p class="section__lede">Every variant comes in two sizes. Switch sizes on any card before adding it to your bag.</p>
+      <div class="product-grid" id="productGrid"><!-- rendered by script.js --></div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how" id="how">
+    <div class="section__inner how__inner">
+      <div class="how__copy">
+        <p class="eyebrow">The Digital Loop</p>
+        <h2 class="section__title">Scan the pouch. Stay in the loop.</h2>
+        <ol class="how__steps">
+          <li><span class="how__num">1</span><div><strong>Scan</strong><p>Every pouch carries a QR code straight to your NutriGO account.</p></div></li>
+          <li><span class="how__num">2</span><div><strong>Discover</strong><p>See ingredients, wellness content and your variant's story.</p></div></li>
+          <li><span class="how__num">3</span><div><strong>Engage</strong><p>Collect points toward NutriGO Rewards with every scan.</p></div></li>
+          <li><span class="how__num">4</span><div><strong>Repeat</strong><p>Reorder your favourite pack in two taps, right from here.</p></div></li>
+        </ol>
+      </div>
+      <div class="how__qr">
+        <img src="images/qr.jpg" alt="QR code linking to the NutriGO digital experience" />
+        <p>Scan to open the NutriGO experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REWARDS / CTA BAND ============ -->
+  <section class="rewards" id="rewards">
+    <div class="section__inner rewards__inner">
+      <div>
+        <p class="eyebrow eyebrow--onDark">NutriGO Rewards</p>
+        <h2 class="section__title section__title--onDark">Your first scan unlocks 10% off your next pack.</h2>
+        <p class="rewards__sub">No app to download — just scan, sign up, and every purchase after that earns you closer to a free pouch.</p>
+      </div>
+      <a href="#shop" class="btn btn--primary">Start earning</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="images/logo.jpg" alt="" class="nav__logomark" />
+      <span>NutriGO</span>
+    </div>
+    <p class="footer__tag">A Little Wellness, Everyday. — a functional wellness candy brand under Nestlé Bangladesh PLC.</p>
+    <p class="footer__note">This is a demo storefront. Orders placed here are not real and no payment is taken.</p>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your cart">
+  <div class="cart-drawer__head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart">✕</button>
+  </div>
+  <div class="cart-drawer__items" id="cartItems"></div>
+  <div class="cart-drawer__foot">
+    <div class="cart-drawer__subtotal">
+      <span>Subtotal</span>
+      <strong id="cartSubtotal">৳0</strong>
+    </div>
+    <button class="btn btn--primary btn--block" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+
+<!-- ============ CHECKOUT MODAL ============ -->
+<div class="overlay" id="checkoutOverlay"></div>
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout">
+  <button class="icon-btn modal__close" id="checkoutClose" aria-label="Close checkout">✕</button>
+
+  <div id="checkoutForm">
+    <h2>Checkout</h2>
+    <p class="modal__note">This is a demo — no real order or payment is processed.</p>
+    <form id="orderForm">
+      <label>Full name<input type="text" name="name" required placeholder="e.g. Samiya Hossain" /></label>
+      <label>Phone number<input type="tel" name="phone" required placeholder="01XXXXXXXXX" /></label>
+      <label>Delivery address<textarea name="address" required rows="2" placeholder="House, road, area, city"></textarea></label>
+      <div class="modal__summary" id="checkoutSummary"></div>
+      <button type="submit" class="btn btn--primary btn--block">Place order (demo)</button>
+    </form>
+  </div>
+
+  <div id="checkoutSuccess" hidden>
+    <div class="modal__check" aria-hidden="true">✓</div>
+    <h2>Order placed!</h2>
+    <p class="modal__note">Thanks — this demo order isn't real, but that's exactly how the flow would feel.</p>
+    <button class="btn btn--primary btn--block" id="continueShopping">Continue shopping</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
